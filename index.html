@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <title>Mantova Giants - Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/logo-giants.png" alt="Mantova Giants Logo" style="height: 40px;">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="chi-siamo.html">Chi Siamo</a></li>
+          <li class="nav-item"><a class="nav-link" href="giocatori.html">Giocatori</a></li>
+          <li class="nav-item"><a class="nav-link" href="merch.html">Merch</a></li>
+        </ul>
+        <button class="btn btn-outline-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+          <i class="bi bi-cart-fill"></i>
+          Carrello <span class="badge text-bg-danger" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero-section">
+    <div class="container" data-aos="fade-up">
+      <h1 class="display-1 text-primary">MANTOVA GIANTS</h1>
+      <p class="lead text-white-50">La leggenda vive. Il futuro ci attende.</p>
+      <a href="#next-game" class="btn btn-primary btn-lg px-5 py-3 text-uppercase fw-bold text-black">Prossima Partita</a>
+    </div>
+  </header>
+
+  <section class="container my-5 py-4 section-highlight" data-aos="fade-up">
+    <div class="row text-center align-items-center">
+      <div class="col-md-4">
+        <h3 class="text-white-50">GIANTS</h3>
+        <h1 class="display-1 text-primary fw-bold">102</h1>
+      </div>
+      <div class="col-md-4">
+        <p class="text-white-50 mb-0">RISULTATO FINALE</p>
+        <h2 class="text-primary">VITTORIA!</h2>
+        <p class="text-white-50 mt-0">vs Rivali</p>
+      </div>
+      <div class="col-md-4">
+        <h3 class="text-white-50">RIVALI</h3>
+        <h1 class="display-1 text-secondary fw-bold">99</h1>
+      </div>
+    </div>
+  </section>
+  
+  <section id="next-game" class="container text-center my-5 py-5" data-aos="fade-up">
+    <h2>PROSSIMA PARTITA: GIANTS vs RIVALI</h2>
+    <p class="lead">PalaGiants - 30 Novembre 2025</p>
+    <div id="countdown" class="my-4">
+      </div>
+  </section>
+
+  <section class="container my-5 py-5" data-aos="fade-up">
+    <div class="row align-items-center">
+      <div class="col-md-6" data-aos="fade-right" data-aos-delay="200">
+        <img src="img/player-1.jpg" class="img-fluid player-of-week" alt="Giocatore della settimana">
+      </div>
+      <div class="col-md-6" data-aos="fade-left" data-aos-delay="200">
+        <h2 class="text-primary">PLAYER OF THE WEEK</h2>
+        <h1 class="display-4">#10 MARIO ROSSI</h1>
+        <p class="lead text-white-50">Con una tripla doppia da 32 punti, 10 rimbalzi e 12 assist, Rossi ha dominato l'ultima partita.</p>
+        <a href="giocatori.html" class="btn btn-primary btn-lg text-black">Vedi il Roster</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="container my-5" data-aos="fade-up">
+    <h2 class="text-center mb-4 text-primary">Ultime News</h2>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="card bg-dark text-white">
+          <img src="img/news-1.jpg" class="card-img-top" alt="News 1">
+          <div class="card-body">
+            <h5 class="card-title text-primary">Nuovo Acquisto!</h5>
+            <p class="card-text">Un nuovo centro si unisce alla squadra...</p>
+            <a href="#" class="btn btn-outline-primary">Leggi</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="card bg-dark text-white">
+          <img src="img/news-2.jpg" class="card-img-top" alt="News 2">
+          <div class="card-body">
+            <h5 class="card-title text-primary">Iniziata la Campagna Abbonamenti</h5>
+            <p class="card-text">Assicurati il tuo posto al PalaGiants per la prossima stagione...</p>
+            <a href="#" class="btn btn-outline-primary">Scopri</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="300">
+        <div class="card bg-dark text-white">
+          <img src="img/news-3.jpg" class="card-img-top" alt="News 3">
+          <div class="card-body">
+            <h5 class="card-title text-primary">Giovanili in Finale</h5>
+            <p class="card-text">La nostra Under 19 vola alle finali nazionali...</p>
+            <a href="#" class="btn btn-outline-primary">Leggi</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  
+  <footer class="text-center py-4 bg-dark mt-5">
+    <p>&copy; 2025 Mantova Giants. Tutti i diritti riservati.</p>
+  </footer>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">
+    <div class="offcanvas-header">
+      <h5 class="offcanvas-title">Il tuo Carrello</h5>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+    </div>
+    <div class="offcanvas-body">
+      <div id="cart-items">
+        <p id="cart-empty-msg">Il tuo carrello è vuoto.</p>
+      </div>
+      <hr>
+      <h4 class="text-end">Totale: <span id="cart-total" class="text-primary">0.00 €</span></h4>
+      <button class="btn btn-primary d-block w-100 mt-3 text-black">Acquista Ora</button>
+    </div>
+  </div>
+  
+  <div class="toast-container position-fixed bottom-0 end-0 p-3">
+    <div id="liveToast" class="toast" role="alert">
+      <div class="toast-header">
+        <strong class="me-auto text-primary"><i class="bi bi-check-circle-fill"></i> Successo!</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+      </div>
+      <div class="toast-body" id="toast-body-msg">
+        Articolo aggiunto al carrello.
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+    
+    const countDownDate = new Date("Nov 30, 2025 21:00:00").getTime();
+    const x = setInterval(function() {
+      const now = new Date().getTime();
+      const distance = countDownDate - now;
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+      document.getElementById("countdown").innerHTML = 
+        `${days}g : ${hours}h : ${minutes}m : ${seconds}s`;
+      if (distance < 0) {
+        clearInterval(x);
+        document.getElementById("countdown").innerHTML = "PARTITA IN CORSO";
+      }
+    }, 1000);
+  </script>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="it" data-bs-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <title>Mantova Giants - Giocatori</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&display=swap">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">
+        <img src="img/logo-giants.png" alt="Mantova Giants Logo" style="height: 40px;">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="chi-siamo.html">Chi Siamo</a></li>
+          <li class="nav-item"><a class="nav-link active" href="giocatori.html">Giocatori</a></li>
+          <li class="nav-item"><a class="nav-link" href="merch.html">Merch</a></li>
+        </ul>
+        <button class="btn btn-outline-primary" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas">
+          <i class="bi bi-cart-fill"></i>
+          Carrello <span class="badge text-bg-danger" id="cart-count">0</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5">
+    <h1 class="text-center mb-4 text-primary" data-aos="fade-up">IL ROSTER 2025</h1>
+    <div class="filter-container text-center mb-4" data-aos="fade-up" data-aos-delay="100">
+      <select id="filterCategory" class="form-select w-auto mx-auto">
+        <option value="all">Tutti i Ruoli</option>
+        <option value="guardia">Guardie</option>
+        <option value="ala">Ali</option>
+        <option value="centro">Centri</option>
+      </select>
+    </div>
+
+    <div class="row g-4" id="catalogue">
+
+      <div class="col-12 col-md-6 col-lg-3 card-item" data-category="guardia" data-aos="fade-up">
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="img/player-1.jpg" style="width:100%; height:100%; object-fit: cover; border-radius: var(--bs-card-border-radius);" alt="Giocatore 1">
+            </div>
+            <div class="flip-card-back">
+              <h3>#10 ROSSI</h3>
+              <p>Playmaker</p>
+              <ul class="list-unstyled">
+                <li>PPG: 21.5</li>
+                <li>AST: 8.2</li>
+                <li>REB: 3.1</li>
+              </ul>
+              <button class="btn btn-primary text-black" onclick="showPlayerModal('Mario Rossi', '#10', 'img/player-1.jpg', 'Bio: Mario è il nostro playmaker stella...')">
+                Bio Completa
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-12 col-md-6 col-lg-3 card-item" data-category="guardia" data-aos="fade-up" data-aos-delay="100">
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="img/player-2.jpg" style="width:100%; height:100%; object-fit: cover; border-radius: var(--bs-card-border-radius);" alt="Giocatore 2">
+            </div>
+            <div class="flip-card-back">
+              <h3>#5 BIANCHI</h3>
+              <p>Guardia</p>
+              <ul class="list-unstyled">
+                <li>PPG: 18.1</li>
+                <li>AST: 4.0</li>
+                <li>REB: 7.5</li>
+              </ul>
+              <button class="btn btn-primary text-black" onclick="showPlayerModal('Luca Bianchi', '#5', 'img/player-2.jpg', 'Bio: Luca è un difensore incredibile...')">
+                Bio Completa
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-12 col-md-6 col-lg-3 card-item" data-category="centro" data-aos="fade-up" data-aos-delay="200">
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="img/player-5.jpg" style="width:100%; height:100%; object-fit: cover; border-radius: var(--bs-card-border-radius);" alt="Giocatore 5">
+            </div>
+            <div class="flip-card-back">
+              <h3>#23 VERDI</h3>
+              <p>Centro</p>
+              <ul class="list-unstyled">
+                <li>PPG: 15.0</li>
+                <li>AST: 2.1</li>
+                <li>REB: 12.5</li>
+              </ul>
+              <button class="btn btn-primary text-black" onclick="showPlayerModal('Marco Verdi', '#23', 'img/player-5.jpg', 'Bio: Un muro difensivo.')">
+                Bio Completa
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="col-12 col-md-6 col-lg-3 card-item" data-category="ala" data-aos="fade-up" data-aos-delay="300">
+        <div class="flip-card">
+          <div class="flip-card-inner">
+            <div class="flip-card-front">
+              <img src="img/player-4.jpg" style="width:100%; height:100%; object-fit: cover; border-radius: var(--bs-card-border-radius);" alt="Giocatore 4">
+            </div>
+            <div class="flip-card-back">
+              <h3>#7 GIALLI</h3>
+              <p>Ala Grande</p>
+              <ul class="list-unstyled">
+                <li>PPG: 16.2</li>
+                <li>AST: 3.3</li>
+                <li>REB: 9.0</li>
+              </ul>
+              <button class="btn btn-primary text-black" onclick="showPlayerModal('Paolo Gialli', '#7', 'img/player-4.jpg', 'Bio: Veterano e leader.')">
+                Bio Completa
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  
+  <footer class="text-center py-4 bg-dark mt-5">
+    <p>&copy; 2025 Mantova Giants. Tutti i diritti riservati.</p>
+  </footer>
+
+  <div class="offcanvas offcanvas-end" tabindex="-1" id="cartOffcanvas">...</div>
+
+  <div class="modal fade" id="playerModal" tabindex="-1">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content">
+        <div class="modal-header border-0">
+          <h5 class="modal-title text-primary" id="modalPlayerName">Nome Giocatore</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <div class="row">
+            <div class="col-md-5">
+              <img src="" id="modalPlayerImage" class="img-fluid rounded" alt="Foto Giocatore">
+            </div>
+            <div class="col-md-7">
+              <h1 class="display-4 text-primary" id="modalPlayerNumber">#00</h1>
+              <p id="modalPlayerBio">Biografia del giocatore...</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+
+    // Filtro
+    const filterSelect = document.getElementById('filterCategory');
+    const cards = document.querySelectorAll('.card-item');
+
+    filterSelect.addEventListener('change', function() {
+      const value = this.value;
+      cards.forEach(card => {
+        if (value === 'all' || card.dataset.category === value) {
+          card.style.display = 'block'; 
+        } else {
+          card.style.display = 'none';
+        }
+      });
+    });
+
+    // Modale
+    const playerModal = new bootstrap.Modal(document.getElementById('playerModal'));
+    
+    function showPlayerModal(name, number, imgSrc, bio) {
+      document.getElementById('modalPlayerName').innerText = name;
+      document.getElementById('modalPlayerNumber').innerText = number;
+      document.getElementById('modalPlayerImage').src = imgSrc;
+      document.getElementById('modalPlayerBio').innerText = bio;
+      playerModal.show();
+    }
+  </script>
+</body>
+</html>
