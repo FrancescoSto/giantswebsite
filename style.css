@@ -20,11 +20,11 @@ h1, h2, h3, h4, h5, h6, .navbar-brand, .btn {
 body {
   background-color: #121212;
   color: #f8f9fa;
-  padding-top: 70px; /* IMPORTANTE: Spazio per la navbar fissa */
+  padding-top: 70px; /* Spazio per la navbar fissa */
 }
 .navbar {
-  background-color: rgba(0, 0, 0, 0.8); /* Nero più scuro */
-  backdrop-filter: blur(10px);
+  /* MODIFICA: Via il blur, nero solido */
+  background-color: #000; 
   border-bottom: 1px solid rgba(255, 215, 0, 0.2); /* Bordo oro sottile */
 }
 .offcanvas, .toast, .modal-content, .card {
@@ -68,7 +68,6 @@ body {
   align-items: center;
   justify-content: center;
   text-align: center;
-  /* Immagine di sfondo STATICA */
   background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('img/hero-background.jpg');
   background-size: cover;
   background-position: center center;
@@ -81,9 +80,11 @@ body {
 }
 
 /* --- 5. SEZIONI HOME LUNGHE --- */
+/* MODIFICA: Aggiunto colore di sfondo per alternare */
 .section-highlight {
   background-color: #1a1a1a;
   border-radius: 15px;
+  padding: 3rem 1rem;
 }
 .player-of-week img {
   max-height: 500px;
@@ -99,6 +100,11 @@ body {
 
 /* --- 6. GIOCATORI (VIA FLIP-CARD) --- */
 /* Niente più .flip-card. Lo stile ora è sul .card:hover (vedi punto 3) */
+.card-img-top-players {
+  height: 300px;
+  object-fit: cover;
+  object-position: top;
+}
 
 /* --- 7. MAPPA (chi-siamo.html) --- */
 #map {
@@ -111,7 +117,7 @@ body {
 /* --- 8. MOBILE-FIRST (Responsive) --- */
 @media (max-width: 768px) {
   .hero-section {
-    height: 70vh; /* Altezza Hero più bassa su mobile */
+    height: 60vh; /* MODIFICA: Altezza Hero più bassa su mobile */
     background-attachment: scroll; /* Togliamo parallasse su mobile (pesante) */
   }
   .hero-section h1 {
